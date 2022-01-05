@@ -62,14 +62,27 @@ Recommendation systems are algorithms that aim to present the most accurate prod
  
 # References
 Duffy, S. (2019, Aug 8). Salesforce is named a leader in the 2019 Gartner Magic Quadrant for low code application platforms. San Francisco: Salesforce. https://www.salesforce.com/blog/gartner-lcap/
+
+
 Dushnitsky, G., & Stroube, B. K. (2021). Low-code entrepreneurship: Shopify and the alternative path to growth. Journal of Business Venturing Insights, 16(e00251), 1. https://doi.org/10.1016/j.jbvi.2021.e00251
+
+
 Lethbridge, T. C. (2021). Low-Code Is Often High-Code, So We Must Design Low-Code Platforms to Enable Proper Software Engineering (inproceedings). Springer International Publishing. https://doi.org/10.1007/978-3-030-89159-6_14
+
+
 Liao, W., & Guzide, O. (October 2020). Low-Code/No-Code Software Development Platforms and their Uses in Computer Science and Information Technology Education. Journal of Computing Sciences in Colleges, Volume 36(Issue 3), 175. http://ccsc.org/publications/journals/EA2020.pdf
+
+
 Unqork. (2020, Apr 01). New York City has Deployed a Covid-19 Engagement Portal Built in Partnership with Unqork to Manage Growing Crisis. New York: PR Newswire. https://www.prnewswire.com/news-releases/new-york-city-has-deployed-a-covid-19-engagement-portal-built-in-partnership-with-unqork-to-manage-growing-crisis-301033065.html?tc=eml_cleartime/
+
+
 Unqork. (2020, Apr 23). Using Unqork's No-Code Software, Washington, DC Deploys COVID-19 Support Hub and New York City Delivers Over Two Million Meals. New York: PR Newswire. https://www.prnewswire.com/news-releases/using-unqorks-no-code-software-washington-dc-deploys-covid-19-support-hub-and-new-york-city-delivers-over-two-million-meals-301046084.html
+
+
 Woo, M. (2020). The Rise of No/Low Code Software Development—No Experience Needed? Engineering, 6(9), 960-961. https://doi.org/10.1016/j.eng.2020.07.007
 (https://www.planettogether.com/blog/advantages-and-disadvantages-of-drag-and-drop-scheduling-in-manufacturing)
- 
- 
+
+
 International Journal of e-Education, e-Business, e-Management and e-Learning, Vol. 2, No. 3, June 2012, 232-233
 https://edepot.wur.nl/361328
+
