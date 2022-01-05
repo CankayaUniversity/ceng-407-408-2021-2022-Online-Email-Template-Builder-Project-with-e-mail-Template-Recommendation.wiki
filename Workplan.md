@@ -1,1 +1,1 @@
-![workplan](https://drive.google.com/file/d/1c7mO1b3m9nK1LjHlOjSn1VU3lAqoCbaQ/view)
+![workplan](https://kulturpostasi.com/wp-content/uploads/2022/01/Ekran-Resmi-2022-01-05-12.13.21.png)
