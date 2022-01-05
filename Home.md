@@ -3,19 +3,19 @@ Users will be able to create an impressive HTML email without knowing how to cod
 1. [Group Members](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Group-Members)
 
 
-2.[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Literature-Review)
+2. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Literature-Review)
 
 
-3.[Website](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Website)
+3. [Website](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Website)
 
 
-4.[Workplan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Workplan)
+4. [Workplan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Workplan)
 
 
-5.[SRS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Software-Requirements-Specification-(SRS))
+5. [SRS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Software-Requirements-Specification-(SRS))
 
 
-6.[SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Software-Design-Description-(SDD))
+6. [SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Software-Design-Description-(SDD))
 
 
-7.[Mockup Project Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Mockup-Project-Page)
+7. [Mockup Project Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Online-Email-Template-Builder-Project-with-e-mail-Template-Recommendation/wiki/Mockup-Project-Page)
