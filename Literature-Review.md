@@ -1,15 +1,13 @@
-Cankaya University
+### Cankaya University
  
-Literature Review
+## Literature Review
  
-Online Email Template Builder Project with email Template Recommendation System
+# Online Email Template Builder Project with email Template Recommendation System
  
-Deniz ŞENER - 201611221
-Hüseyin GÜLER - 201711030
-Mehmet Can ABİDİNOĞLU - 201611001
-İlyas Buğra ASLAN - 201511002
- 
- 
+### Deniz ŞENER - 201611221
+### Hüseyin GÜLER - 201711030
+### Mehmet Can ABİDİNOĞLU - 201611001
+### İlyas Buğra ASLAN - 201511002
  
  
  
@@ -17,13 +15,15 @@ Mehmet Can ABİDİNOĞLU - 201611001
  
  
  
-Abstract	3
-Introduction	3
-Low Code No Code	3
-Drag and Drop	4
-E-mail Marketing	5
-Recommendation Systems	6
-References	6
+ 
+ 
+# Abstract
+# Introduction
+# Low Code No Code
+# Drag and Drop
+# E-mail Marketing
+# Recommendation Systems
+# References
  
  
  
