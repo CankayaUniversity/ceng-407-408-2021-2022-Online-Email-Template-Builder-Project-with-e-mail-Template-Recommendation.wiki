@@ -1,3 +1,1 @@
-This is the project report page
-
-https://drive.google.com/file/d/17ZW707V7qQLcuTBLWtIsSsTHi0FnlT7h/view?usp=sharing
+[Project Report of Email Template Builder](  https://drive.google.com/file/d/1EeIZL47bVfTbM9TY7mNnWj7EjgErAejZ/view?usp=sharing)
